@@ -1,0 +1,11 @@
+﻿name,email,course,status,enrolled_date
+Arun Kumar,arun.kumar@example.com,Python Basics,enrolled,2026-11-02
+Priya Sharma,priya.sharma@example.com,Data Analytics,enrolled,2026-11-03
+John David,john.david@example.com,Generative AI,enrolled,2026-11-03
+Divya Nair,divya.nair@example.com,Data Analytics,enrolled,2026-11-05
+Sneha Iyer,sneha.iyer@example.com,Python Basics,enrolled,2026-11-06
+Vignesh B,vignesh.b@example.com,Generative AI,enrolled,2026-11-06
+Lakshmi Priya,lakshmi@example.com,Data Analytics,enrolled,2026-11-07
+Suresh Babu,suresh.babu@example.com,Python Basics,enrolled,2026-11-09
+Arun Kumar,arun.kumar@example.com,Generative AI,enrolled,2026-11-10
+Fathima Z,fathima.z@example.com,Data Analytics,enrolled,2026-11-10
